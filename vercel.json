@@ -1,6 +1,8 @@
 {
   "redirects": [
     { "source": "/components", "destination": "/components/", "permanent": true },
+    { "source": "/fun-projects", "destination": "/projects", "permanent": true },
+    { "source": "/es/fun-projects", "destination": "/es/projects", "permanent": true },
     {
       "source": "/",
       "has": [{ "type": "cookie", "key": "locale", "value": { "re": "^es$" } }],

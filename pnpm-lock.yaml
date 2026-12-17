@@ -47,16 +47,16 @@ importers:
         version: 10.2.19(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))
       '@storybook/addon-docs':
         specifier: ^10.1.8
-        version: 10.2.19(@types/react@19.2.14)(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+        version: 10.2.19(@types/react@19.2.14)(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@storybook/addon-onboarding':
         specifier: ^10.1.8
         version: 10.2.19(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))
       '@storybook/addon-vitest':
         specifier: ^10.6.2
-        version: 10.6.5(@vitest/browser-playwright@4.1.0)(@vitest/browser@4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(react@19.2.4)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vitest@4.1.0)
+        version: 10.6.5(@vitest/browser-playwright@4.1.0)(@vitest/browser@4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(react@19.2.4)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vitest@4.1.0)
       '@storybook/react-vite':
         specifier: ^10.1.8
-        version: 10.2.19(esbuild@0.27.4)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+        version: 10.2.19(esbuild@0.27.4)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@types/node':
         specifier: ^24.10.1
         version: 24.12.0
@@ -77,13 +77,13 @@ importers:
         version: 5.7.13(rollup@4.59.0)(supports-color@7.2.0)
       '@vitejs/plugin-react':
         specifier: ^5.1.1
-        version: 5.2.0(supports-color@7.2.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+        version: 5.2.0(supports-color@7.2.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@vitest/browser-playwright':
         specifier: ^4.0.15
-        version: 4.1.0(playwright@1.58.2)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
+        version: 4.1.0(playwright@1.58.2)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
       '@vitest/coverage-v8':
         specifier: ^4.0.15
-        version: 4.1.0(@vitest/browser@4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(vitest@4.1.0)
+        version: 4.1.0(@vitest/browser@4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(vitest@4.1.0)
       eslint:
         specifier: ^9.39.1
         version: 9.39.4(supports-color@7.2.0)
@@ -121,11 +121,11 @@ importers:
         specifier: ^8.46.4
         version: 8.57.1(eslint@9.39.4(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       vite:
-        specifier: ^7.3.7
-        version: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+        specifier: ^7.3.8
+        version: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
       vitest:
         specifier: ^4.0.15
-        version: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+        version: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
 
 packages:
 
@@ -3051,8 +3051,8 @@ packages:
   vfile@6.0.3:
     resolution: {integrity: sha512-KzIbH/9tXat2u30jf+smMwFCsno4wHVdNmzFyL+T/L3UGqqk6JKfVqOFOZEpZSHADH1k40ab6NUIXZq422ov3Q==}
 
-  vite@7.3.7:
-    resolution: {integrity: sha512-AHEzTORMbi7/7aXp7w7KZ5+DCUdSeLsJz0grY8xHpc9DHdYb0vQu6DqJfm2tOw3gDExNgPgnJTXxM6syYFHaCA==}
+  vite@7.3.8:
+    resolution: {integrity: sha512-3tTi78MAKhVk9h+YZVXMQ8POmneJuE97QUPAWtJghHzhH7BAyiqQOC2KZh1DWOsu/USB2cRXhznPByaabvYXfw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -3717,11 +3717,11 @@ snapshots:
     dependencies:
       minipass: 7.1.3
 
-  '@joshwooding/vite-plugin-react-docgen-typescript@0.6.4(typescript@5.9.3)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@joshwooding/vite-plugin-react-docgen-typescript@0.6.4(typescript@5.9.3)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
       glob: 13.0.7
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
     optionalDependencies:
       typescript: 5.9.3
 
@@ -4017,10 +4017,10 @@ snapshots:
       axe-core: 4.11.1
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
 
-  '@storybook/addon-docs@10.2.19(@types/react@19.2.14)(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@storybook/addon-docs@10.2.19(@types/react@19.2.14)(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.2.14)(react@19.2.4)
-      '@storybook/csf-plugin': 10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@storybook/csf-plugin': 10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@storybook/icons': 2.0.1(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@storybook/react-dom-shim': 10.2.19(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))
       react: 19.2.4
@@ -4038,37 +4038,37 @@ snapshots:
     dependencies:
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
 
-  '@storybook/addon-vitest@10.6.5(@vitest/browser-playwright@4.1.0)(@vitest/browser@4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(react@19.2.4)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vitest@4.1.0)':
+  '@storybook/addon-vitest@10.6.5(@vitest/browser-playwright@4.1.0)(@vitest/browser@4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(react@19.2.4)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vitest@4.1.0)':
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.2.4)
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
     optionalDependencies:
-      '@vitest/browser': 4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
-      '@vitest/browser-playwright': 4.1.0(playwright@1.58.2)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
-      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@vitest/browser': 4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
+      '@vitest/browser-playwright': 4.1.0(playwright@1.58.2)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
+      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
     transitivePeerDependencies:
       - react
 
-  '@storybook/builder-vite@10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@storybook/builder-vite@10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
-      '@storybook/csf-plugin': 10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@storybook/csf-plugin': 10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
       ts-dedent: 2.2.0
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
     transitivePeerDependencies:
       - esbuild
       - rollup
       - webpack
 
-  '@storybook/csf-plugin@10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@storybook/csf-plugin@10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
       unplugin: 2.3.11
     optionalDependencies:
       esbuild: 0.27.4
       rollup: 4.59.0
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
 
   '@storybook/global@5.0.0': {}
 
@@ -4087,11 +4087,11 @@ snapshots:
       react-dom: 19.2.4(react@19.2.4)
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
 
-  '@storybook/react-vite@10.2.19(esbuild@0.27.4)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@storybook/react-vite@10.2.19(esbuild@0.27.4)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
-      '@joshwooding/vite-plugin-react-docgen-typescript': 0.6.4(typescript@5.9.3)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@joshwooding/vite-plugin-react-docgen-typescript': 0.6.4(typescript@5.9.3)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@rollup/pluginutils': 5.3.0(rollup@4.59.0)
-      '@storybook/builder-vite': 10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@storybook/builder-vite': 10.2.19(esbuild@0.27.4)(rollup@4.59.0)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@storybook/react': 10.2.19(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(storybook@10.6.5(@types/react@19.2.14)(react@19.2.4))(supports-color@7.2.0)(typescript@5.9.3)
       empathic: 2.0.0
       magic-string: 0.30.21
@@ -4101,7 +4101,7 @@ snapshots:
       resolve: 1.22.11
       storybook: 10.6.5(@types/react@19.2.14)(react@19.2.4)
       tsconfig-paths: 4.2.0
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
     transitivePeerDependencies:
       - esbuild
       - rollup
@@ -4420,7 +4420,7 @@ snapshots:
       json-schema-to-ts: 1.6.4
       ts-morph: 12.0.0
 
-  '@vitejs/plugin-react@5.2.0(supports-color@7.2.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@vitejs/plugin-react@5.2.0(supports-color@7.2.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
       '@babel/core': 7.29.0(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.29.0(supports-color@7.2.0))
@@ -4428,33 +4428,33 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-rc.3
       '@types/babel__core': 7.20.5
       react-refresh: 0.18.0
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitest/browser-playwright@4.1.0(playwright@1.58.2)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)':
+  '@vitest/browser-playwright@4.1.0(playwright@1.58.2)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)':
     dependencies:
-      '@vitest/browser': 4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
-      '@vitest/mocker': 4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@vitest/browser': 4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
+      '@vitest/mocker': 4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       playwright: 1.58.2
       tinyrainbow: 3.1.0
-      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
     transitivePeerDependencies:
       - bufferutil
       - msw
       - utf-8-validate
       - vite
 
-  '@vitest/browser@4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)':
+  '@vitest/browser@4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)':
     dependencies:
       '@blazediff/core': 1.9.1
-      '@vitest/mocker': 4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@vitest/mocker': 4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@vitest/utils': 4.1.0
       magic-string: 0.30.21
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.1.0
-      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       ws: 8.22.0
     transitivePeerDependencies:
       - bufferutil
@@ -4462,7 +4462,7 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/coverage-v8@4.1.0(@vitest/browser@4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(vitest@4.1.0)':
+  '@vitest/coverage-v8@4.1.0(@vitest/browser@4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0))(vitest@4.1.0)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/utils': 4.1.0
@@ -4474,9 +4474,9 @@ snapshots:
       obug: 2.1.1
       std-env: 4.0.0
       tinyrainbow: 3.1.0
-      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      vitest: 4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
     optionalDependencies:
-      '@vitest/browser': 4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
+      '@vitest/browser': 4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
 
   '@vitest/expect@3.2.4':
     dependencies:
@@ -4495,13 +4495,13 @@ snapshots:
       chai: 6.2.2
       tinyrainbow: 3.1.0
 
-  '@vitest/mocker@4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))':
+  '@vitest/mocker@4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))':
     dependencies:
       '@vitest/spy': 4.1.0
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
 
   '@vitest/pretty-format@3.2.4':
     dependencies:
@@ -6141,7 +6141,7 @@ snapshots:
       '@types/unist': 3.0.3
       vfile-message: 4.0.3
 
-  vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0):
+  vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0):
     dependencies:
       esbuild: 0.27.4
       fdir: 6.5.0(picomatch@4.0.3)
@@ -6154,10 +6154,10 @@ snapshots:
       fsevents: 2.3.3
       tsx: 4.21.0
 
-  vitest@4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0)):
+  vitest@4.1.0(@edge-runtime/vm@3.2.0)(@types/node@24.12.0)(@vitest/browser-playwright@4.1.0)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0)):
     dependencies:
       '@vitest/expect': 4.1.0
-      '@vitest/mocker': 4.1.0(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))
+      '@vitest/mocker': 4.1.0(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))
       '@vitest/pretty-format': 4.1.0
       '@vitest/runner': 4.1.0
       '@vitest/snapshot': 4.1.0
@@ -6174,12 +6174,12 @@ snapshots:
       tinyexec: 1.0.4
       tinyglobby: 0.2.15
       tinyrainbow: 3.1.0
-      vite: 7.3.7(@types/node@24.12.0)(tsx@4.21.0)
+      vite: 7.3.8(@types/node@24.12.0)(tsx@4.21.0)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@edge-runtime/vm': 3.2.0
       '@types/node': 24.12.0
-      '@vitest/browser-playwright': 4.1.0(playwright@1.58.2)(vite@7.3.7(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
+      '@vitest/browser-playwright': 4.1.0(playwright@1.58.2)(vite@7.3.8(@types/node@24.12.0)(tsx@4.21.0))(vitest@4.1.0)
     transitivePeerDependencies:
       - msw
 

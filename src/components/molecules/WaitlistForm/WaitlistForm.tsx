@@ -68,6 +68,8 @@ export const WaitlistForm: React.FC<WaitlistFormProps> = ({
       return;
     }
 
+    const referralCode = new FormData(event.currentTarget).get('referralCode');
+
     setFieldError(null);
     setErrorMessage('');
     setStatus('submitting');
@@ -80,6 +82,7 @@ export const WaitlistForm: React.FC<WaitlistFormProps> = ({
           ...(!isMobile && { firstName: trimmedFirstName }),
           email: trimmedEmail,
           lang: i18n.language,
+          referralCode,
         }),
       });
 
@@ -94,6 +97,10 @@ export const WaitlistForm: React.FC<WaitlistFormProps> = ({
       }
 
       setStatus('error');
+      if (response.status === 429) {
+        setErrorMessage(t('errors.rateLimited'));
+        return;
+      }
       setErrorMessage(data.message || t('errors.subscription'));
     } catch {
       setStatus('error');
@@ -128,6 +135,10 @@ export const WaitlistForm: React.FC<WaitlistFormProps> = ({
           disabled={isSubmitting}
           error={fieldError === 'email'}
         />
+      </div>
+      {/* Honeypot: hidden from people, filled only by bots */}
+      <div className="sr-only" aria-hidden="true">
+        <input type="text" name="referralCode" tabIndex={-1} autoComplete="off" />
       </div>
       <div className="qd-waitlist-form__submit">
         <Button variant="primary" type="submit" disabled={isSubmitting}>

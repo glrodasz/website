@@ -8,6 +8,9 @@ importers:
 
   .:
     dependencies:
+      '@vercel/firewall':
+        specifier: ^2.0.2
+        version: 2.0.2
       i18next:
         specifier: ^26.3.4
         version: 26.3.4(typescript@5.9.3)
@@ -1544,6 +1547,10 @@ packages:
 
   '@vercel/error-utils@2.0.3':
     resolution: {integrity: sha512-CqC01WZxbLUxoiVdh9B/poPbNpY9U+tO1N9oWHwTl5YAZxcqXmmWJ8KNMFItJCUUWdY3J3xv8LvAuQv2KZ5YdQ==}
+
+  '@vercel/firewall@2.0.2':
+    resolution: {integrity: sha512-VrXNShq9JdvXnUio/29Pdb9HTdEaUHV8Q8PulV8arUfWwB5sMwgqbqaSIRf6E0DvHTmVLioBp+vegWkDinR2eQ==}
+    engines: {node: '>= 22'}
 
   '@vercel/nft@1.5.0':
     resolution: {integrity: sha512-IWTDeIoWhQ7ZtRO/JRKH+jhmeQvZYhtGPmzw/QGDY+wDCQqfm25P9yIdoAFagu4fWsK4IwZXDFIjrmp5rRm/sA==}
@@ -4355,6 +4362,8 @@ snapshots:
       es-module-lexer: 1.5.0
 
   '@vercel/error-utils@2.0.3': {}
+
+  '@vercel/firewall@2.0.2': {}
 
   '@vercel/nft@1.5.0(rollup@4.59.0)(supports-color@7.2.0)':
     dependencies:

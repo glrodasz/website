@@ -18,6 +18,7 @@
     "build-storybook": "npm run build:tokens && npm run build:usage && npm run build:posts && storybook build"
   },
   "dependencies": {
+    "@vercel/firewall": "^2.0.2",
     "i18next": "^26.3.4",
     "i18next-browser-languagedetector": "^8.2.1",
     "phosphor-react": "^1.4.1",

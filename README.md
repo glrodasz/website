@@ -52,7 +52,7 @@ pnpm dev
 - **Content is data.** Courses, projects, socials and Lifestyle picks live in typed files under `src/data/`; the career story is Markdown in `src/content/history.md` and `history.es.md`; UI copy lives in `src/locales/{en,es}/`.
 - **Blog posts are fetched at build time.** `scripts/build-posts.ts` reads the English and Spanish RSS feeds of blog.guillermorodas.com and writes them to `src/generated/`, so the site never calls the blog from the browser.
 - **Two languages, one set of routes.** English is served at `/`, Spanish under `/es`. On a first visit Vercel sends Spanish-speaking browsers to `/es` based on `Accept-Language`; once a visitor picks a language, a `locale` cookie wins.
-- **One serverless function.** `api/subscribe.ts` adds AI-First Programming waitlist sign-ups to the Brevo list for the visitor's language.
+- **One serverless function.** `api/subscribe.ts` adds AI-First Programming waitlist sign-ups to the Brevo list for the visitor's language. A Vercel Firewall rule with the `@vercel/firewall` rate limit ID `subscribe` caps sign-ups per IP, and a honeypot field filters bots.
 - **Design tokens drive every style.** Token JSON in `src/tokens/json/` follows a three-level hierarchy (global → system → component) in the W3C DTCG format and compiles to CSS custom properties. Component CSS only uses component tokens; light and dark themes swap the system level.
 
 **Tech stack:** React 19 · TypeScript · Vite · React Router · i18next · Storybook · Quantum Design tokens · Vercel (hosting and serverless function) · Simple Analytics

@@ -14,6 +14,7 @@
     "firstName": "Por favor ingresa tu nombre.",
     "email": "Por favor ingresa un correo válido.",
     "subscription": "La suscripción falló, inténtalo de nuevo.",
+    "rateLimited": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo.",
     "network": "Error de red — inténtalo de nuevo."
   }
 }

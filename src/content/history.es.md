@@ -1,4 +1,4 @@
-> Siempre he aprendido experimentando, y muchas veces me puse a construir cosas antes de sentirme del todo listo. Empecé modificando plantillas de Blogger en la adolescencia, y desde entonces he pasado por la universidad, Java, JavaScript full-stack, comunidades de desarrolladores, agencias, startups y equipos internacionales. En todas esas etapas el patrón ha sido el mismo. Aprendo probando y construyendo con otras personas.
+> Siempre he aprendido experimentando, y suelo empezar a construir antes de sentirme del todo listo. Empecé modificando plantillas de Blogger en la adolescencia, y sigo aprendiendo igual, probando y construyendo con otras personas.
 
 ## Primeros experimentos con tecnología en el colegio
 
@@ -145,3 +145,19 @@ Logramos manejarlo bien. Hablamos con nuestros sponsors y acordamos aplazar. Nad
 Fue un evento muy bonito y una experiencia increíble a pesar de que tuvo que ser en línea. Todavía hoy, cuando me encuentro a los speakers, me lo agradecen. Para ellos también fue una sorpresa, y lo recuerdan como un trabajo muy bien hecho.
 
 Aunque fue un reto maravilloso, me lo pensaría dos veces si tuviera que hacerlo de nuevo. Eso sí, me enseñó que una comunidad puede asumir un reto mucho más grande de lo que nadie espera, y que el cuidado que le pones a las personas que te acompañan crea mucho más impacto del que te puedas imaginar.
+
+## Mentoría y bootcamps
+
+En 2017 fui mentor del bootcamp full-stack de **World Tech Makers**. Salí con la sensación de que nos faltó tiempo para abarcar muchos más temas en profundidad. Un bootcamp busca justamente dar un entrenamiento rápido, así que eso viene con el formato. Pero yo ya tenía experiencia suficiente para profundizar mucho más, y simplemente no había tiempo.
+
+Enseñar siempre ha estado dentro de mí, desde mis primeras charlas hasta los cursos que grabé en **Platzi**. También fui mentor en Platzi Master, que sigo considerando uno de los bootcamps más completos que conozco.
+
+Entonces pasó algo a nivel personal. Iba a tener unos seis meses de licencia de paternidad. Estaría ocupado, pero no tendría que preocuparme por el trabajo. Me pareció el momento ideal para hacer un bootcamp, que por experiencia sé que toma tiempo, y para entregarle algo a la comunidad. La comunidad de desarrolladores me ha dado muchas enseñanzas y a muchas personas les ha dado oportunidades, a mí incluido. Esta era una forma de devolver algo de eso.
+
+Así que planeé desde cero un bootcamp que enseñara JavaScript full-stack de principio a fin, y lo llamé [Undefined Academy](https://undefined.academy/). Ya tenía experiencia transmitiendo en Twitch, así que usé la plataforma para que cualquiera pudiera participar en vivo. Además, cada sesión se subía a [YouTube](https://germo.me/bootcamp-en-diferido) para verla después.
+
+Me habría hecho feliz que se inscribieran unas 50 personas, que ya era más motivación que la decena de estudiantes que tuve en mis primeros bootcamps. Entonces, antes de empezar, revisé la lista y había más de 6.000 personas interesadas. Ahí me di cuenta de que la cosa iba en serio. Un programa tan grande iba a ser difícil de manejar en canales como [Discord](https://germo.me/bootcamp-discord), así que me preparé muy bien y armé guías. Mi comunidad de Twitch y sus moderadores ayudaron muchísimo, atendiendo a los estudiantes y preparando todo el evento.
+
+La primera clase tuvo cerca de 1.000 personas conectadas durante toda la sesión, una cifra inimaginable para esa época, incluso en esa categoría. El programa duró meses. Yo estaba en licencia, pero la vida siguió y tuvimos un par de descansos. Aun así, completamos 13 de las 16 semanas que habíamos planeado. Fue más que un bootcamp, con invitados en distintos temas y algunos eventos especiales. Me enorgullece que entregáramos un bootcamp de alta calidad en español.
+
+La mentoría también ha sido parte de mi carrera cada vez que he tenido tiempo, incluso dentro de las empresas. **Klarna** hacía una conferencia interna llamada [KonferenSE](https://germo.me/konferense2020) que promovía mentores, y yo fui mentor de dos de sus speakers. Di una clase en [Hyper Island](https://hyperisland.com/en/) y participé dos veces como mentor en **Women Developer Academy Europe**. No todo fue en español, como muestran esos tres casos. Lo más reciente fue en [Stockholm AI](https://www.stockholm.ai/), una mentoría más personalizada que me motivó igual.

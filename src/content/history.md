@@ -1,4 +1,4 @@
-> I've always learned by experimenting, and I've often started building things before feeling fully ready. I began by modifying Blogger templates as a teenager, and since then I've gone through university, Java, full-stack JavaScript, developer communities, agencies, startups, and international teams. The pattern has been the same all along. I learn by trying things and building with other people.
+> I've always learned by experimenting, and I often start building before I feel fully ready. It began with modifying Blogger templates as a teenager, and I still learn the same way, by trying things and building with other people.
 
 ## Early Experiments with Tech at School
 

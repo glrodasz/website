@@ -1,4 +1,4 @@
-> Siempre he aprendido experimentando, y muchas veces me puse a construir cosas antes de sentirme del todo listo. Empecé modificando plantillas de Blogger en la adolescencia, y desde entonces he pasado por la universidad, Java, JavaScript full-stack, comunidades de desarrolladores, agencias, startups y equipos internacionales. En todas esas etapas el patrón ha sido el mismo. Aprendo probando y construyendo con otras personas.
+> Siempre he aprendido experimentando, y suelo empezar a construir antes de sentirme del todo listo. Empecé modificando plantillas de Blogger en la adolescencia, y sigo aprendiendo igual, probando y construyendo con otras personas.
 
 ## Primeros experimentos con tecnología en el colegio
 

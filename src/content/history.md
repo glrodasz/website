@@ -145,3 +145,19 @@ We managed to handle it well. We talked to our sponsors and agreed to postpone. 
 It was a beautiful event, and an incredible experience even though it had to be virtual. To this day, when I run into the speakers, they thank me for it. It was a surprise for them too, and they remember it as a very well-done piece of work.
 
 Although it was a wonderful challenge, I would think twice before doing it again. That said, it taught me that a community can take on a much bigger challenge than anyone expects, and that the care you put into the people who join you creates much more impact than you can imagine.
+
+## Mentoring and Bootcamps
+
+In 2017 I was a mentor at the **World Tech Makers** full-stack bootcamp. I left with the feeling that we'd run out of time to cover many topics in depth. A bootcamp is meant to be fast training, so that comes with the format. But I already had enough experience to go much deeper, and there just wasn't time.
+
+Teaching has always been part of me, from my first talks to the courses I recorded on **Platzi**. I was also a mentor in Platzi Master, which I still consider one of the most complete bootcamps I know.
+
+Then something personal came up. I was about to have around six months of paternity leave. I'd be busy, but I wouldn't have to worry about work. It felt like the right moment to build a bootcamp, which I knew from experience takes time, and to give something back to the community. The developer community has taught me a lot and has given many people opportunities, me included. This was a way to return some of that.
+
+So I planned a bootcamp from scratch that would teach full-stack JavaScript end to end, and I called it **Undefined Academy**. I already had experience streaming on Twitch, so I used it to let anyone join live. Every session was also uploaded to [YouTube](https://en.wikipedia.org/wiki/YouTube) to watch later.
+
+I would have been happy with 50 sign-ups, which was already more motivation than the dozen students I had in my first bootcamps. Then, before it started, I checked the list and found more than 6,000 people interested. That's when I realized this was serious. A program that big would be hard to manage across channels like [Discord](https://en.wikipedia.org/wiki/Discord), so I prepared carefully and wrote guides. My Twitch community and its moderators helped a lot, assisting students and setting up the whole event.
+
+The first class had around 1,000 people with us the whole session, a number that was unimaginable at the time, even in that category. The program ran for months. I was on leave, but life went on, so we took a couple of breaks. Even so, we completed 13 of the 16 weeks we'd planned. It grew beyond a bootcamp, with guests on different topics and a few special events. I'm proud that we delivered a high-quality bootcamp in Spanish.
+
+Mentoring has also been part of my career whenever I've had the time, even inside companies. **Klarna** ran an internal conference that promoted mentors, and I mentored two of its speakers. I gave a class at [Hyper Island](https://www.hyperisland.com/) and took part twice as a mentor in **Women Developer Academy Europe**. Not all of it was in Spanish, as those three show. The most recent was at [Stockholm AI](https://www.stockholmai.com/), a more personal kind of mentoring that motivated me just as much.

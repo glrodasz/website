@@ -6,6 +6,8 @@ Todo empezó cuando tenía 14 años y quería crear un sitio web, aunque no ten�
 
 Con el tiempo empecé a modificar también el [CSS](https://en.wikipedia.org/wiki/CSS), aunque en ese momento no sabía que era CSS. Solo experimentaba, rompía cosas y aprendía viendo qué cambiaba.
 
+Escribir también fue parte de eso desde temprano. Me encantaba navegar por internet y me atraían sobre todo los blogs de tutoriales, así que empecé uno propio. Estaba lleno de cómos básicos, como fragmentos de código, personalizaciones del sistema operativo y ajustes de Blogger. Escribí más de 200 posts hasta 2012. Todavía mantengo un blog, porque escribir siempre ha sido parte de cómo aprendo.
+
 Durante los dos años siguientes me enseñé algo de [Visual Basic](https://en.wikipedia.org/wiki/Visual_Basic) y [Flash](https://en.wikipedia.org/wiki/Macromedia_Flash). En el colegio también me introdujeron a [C++](https://en.wikipedia.org/wiki/C%2B%2B) y [Visual Basic for Applications](https://en.wikipedia.org/wiki/Visual_Basic_for_Applications).
 
 Un momento que todavía recuerdo muy bien fue durante mi proyecto final del colegio. Necesitaba repetir una tarea muchas veces y no sabía que existía el ciclo `for`. El cuñado de un amigo me lo explicó y fue una revelación. Ahí empecé a entender que programar no es solo escribir instrucciones, sino encontrar mejores formas de resolver problemas.
@@ -56,9 +58,15 @@ Noté que muchas charlas eran valiosas, pero que también había espacio para me
 
 También animé a otros a compartir lo que sabían, porque todos empiezan en algún lugar.
 
+Hubo otra razón. Yo aprendo con analogías, y a veces me costaba seguir a los speakers en los eventos. Pensaba que tenía que haber una mejor analogía, una mejor forma de contar esa historia. Así que empecé a compartir con mis compañeros de trabajo lo que aprendía en las conferencias, de una forma más fácil de asimilar. Desde **Komet Sales** he dado charlas internas en cada compañía. Son un espacio seguro para probar un tema y ver si funciona antes de llevarlo a una audiencia más grande. Así me di cuenta de que me apasionaba.
+
+El primer meetup que ayudé a organizar fue **Medellín Java**, gracias a uno de mis mayores mentores, Alejandro Pérez. Con su apoyo pude involucrarme de verdad. Java estaba en auge en Medellín en esa época, y sorprendía que no hubiera una comunidad dedicada a él. Organizamos seis meetups. Cuando decidí trabajar solo con JavaScript, también dejé el meetup.
+
 Más tarde, noté que no había un espacio dedicado a los entusiastas del CSS en Medellín. Junto a otras dos organizadoras, Estefany Aguilar y Luisa Vaca, creé **Medellín CSS**, una comunidad que creció más allá de nuestras expectativas. Entre 2018 y 2023 organizamos más de 20 eventos, sobre todo meetups con una charla principal, a veces acompañada de otras, además de talleres para la comunidad. En comparación con las comunidades bien establecidas de Medellín en ese momento, la nuestra fue muy exitosa. Nuestros meetups atraían consistentemente alrededor de 100 asistentes, lo que introdujo nuevos desafíos, como encontrar venues lo suficientemente grandes para albergar a todos.
 
 El éxito de esa comunidad eventualmente nos llevó a organizar la primera conferencia de CSS de Colombia. Fue un hito que mostró el creciente interés en las tecnologías web en la región.
+
+La diversidad siempre ha sido clave para el éxito de una comunidad. Por eso casi siempre he trabajado con mujeres como co-organizadoras. También he dado mentoría en programas dirigidos a mujeres, como **Pioneras Developers** y [Data Science FEM](https://www.datasciencefem.com/).
 
 ## Construyendo mi propia agencia de diseño
 
@@ -99,6 +107,8 @@ En vez de desperdiciar ese tiempo, empecé a invertir en mí leyendo libros de i
 Decidí buscar algo completamente remoto y recordé que había conocido a alguien de [Auth0](https://auth0.com/) en JS Conf Argentina. Ya conocía el producto y su reputación en la industria, así que apliqué por su sitio web. El proceso de entrevistas fue interesante. En lugar de una prueba técnica tradicional, tuve que construir un pequeño proyecto como si ya fuera parte del equipo. Evaluaron no solo mi código, sino también cómo me comunicaba, cómo hacía preguntas y cómo manejaba la incertidumbre. Conseguí el trabajo y me convertí en el segundo empleado de Auth0 en Colombia.
 
 Auth0 me cambió por completo el panorama profesional. De pronto trabajaba con gente muy talentosa de todo el mundo, y eso me empujó a subir mis estándares como ingeniero. También volví al desarrollo full-stack con JavaScript, usando Node.js en producción, y descubrí nuevas áreas de interés como la [gestión de identidades](https://en.wikipedia.org/wiki/Identity_management) y [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth#OAuth_2.0). Trabajar en remoto también aceleró mi inglés, porque cerca del 90% de mi comunicación diaria era en ese idioma.
+
+En Auth0 también pude escribir. Nuestro equipo empezó a trabajar en dos productos y notamos que repetíamos muchos componentes. Siempre me ha gustado [Storybook](https://storybook.js.org/), así que lo usamos para resolver ese problema. Dan Arias me dio la oportunidad de escribir sobre ello y me entrevistó, y de ahí salió el artículo [Our Engineering Experience with React and Storybook](https://auth0.com/blog/our-engineering-experience-with-react-and-storybook/). También trabajé con el equipo de contenido en la primera versión del Quick Start para usar el SDK de Auth0 con React Hooks. Los tutoriales siempre me han llamado la atención, así que me salió natural.
 
 Más allá de lo técnico, Auth0 me presentó los offsites de empresa, que desde entonces he aprendido a valorar en cada compañía. Me mostraron lo importante que es construir relaciones reales con los compañeros, incluso cuando todos son remotos. También pude viajar a Seattle y Buenos Aires, y aprendí a colaborar entre zonas horarias con compañeros en Europa.
 

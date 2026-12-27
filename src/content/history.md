@@ -6,6 +6,8 @@ It all started when I was 14 and wanted to create a website, even though I had n
 
 After a while I started changing the [CSS](https://en.wikipedia.org/wiki/CSS) too, although I didn't know it was CSS at the time. I was just experimenting, breaking things, and learning from what changed.
 
+Writing was part of it from early on. I loved browsing the internet, and I was especially drawn to tutorial blogs, so I started one of my own. It was full of basic how-tos, like code snippets, operating system customizations, and Blogger tweaks. I wrote more than 200 posts until 2012. I still keep a blog today, because writing has always been part of how I learn.
+
 Over the next two years I taught myself some [Visual Basic](https://en.wikipedia.org/wiki/Visual_Basic) and [Flash](https://en.wikipedia.org/wiki/Macromedia_Flash). At school I was also introduced to [C++](https://en.wikipedia.org/wiki/C%2B%2B) and [Visual Basic for Applications](https://en.wikipedia.org/wiki/Visual_Basic_for_Applications).
 
 One moment I still remember clearly was during my final school project. I had to repeat a task many times and I had no idea a `for` statement existed. A friend's brother-in-law explained it to me and it blew my mind. That's when I started to understand that programming isn't only about writing instructions. It's about finding better ways to solve problems.
@@ -56,9 +58,15 @@ I noticed that many talks were valuable, but there was also room to improve how 
 
 I also encouraged others to share what they knew, since everyone starts somewhere.
 
+There was another reason too. I learn through analogies, and sometimes I struggled to follow the speakers at events. I'd think there had to be a better analogy, a better way to tell that story. So I started sharing what I learned at conferences with my coworkers, in a way that was easier to digest. I've given internal talks at every company since **Komet Sales**. They're a safe space to test a topic and see if it works before taking it to a bigger audience. That's how I realized I loved it.
+
+The first meetup I helped organize was **Medellín Java**, thanks to one of my biggest mentors, Alejandro Pérez. With his support I could really get involved. Java was booming in Medellín at the time, and it was surprising that there was no community dedicated to it. We organized six meetups. When I decided to work only with JavaScript, I also stepped away from the meetup.
+
 Later, I noticed there was no dedicated space for CSS enthusiasts in Medellín. Together with two other organizers, Estefany Aguilar and Luisa Vaca, I created **Medellín CSS**, a community that grew beyond our expectations. Between 2018 and 2023, we organized more than 20 events, mostly meetups built around a main talk, sometimes with more, along with workshops for the community. Compared with the well-established communities in Medellín at the time, ours was remarkably successful. Our meetups consistently attracted around 100 attendees, which introduced new challenges, such as finding venues large enough to host everyone.
 
 The success of that community eventually led us to organize Colombia's first CSS conference. It was a milestone that showed the growing interest in web technologies in the region.
+
+Diversity has always been key to the success of a community for me. That's why I've mostly worked with women as co-organizers. I've also mentored in programs aimed at women, such as **Pioneras Developers** and [Data Science FEM](https://www.datasciencefem.com/).
 
 ## Building My Own Design Agency
 
@@ -99,6 +107,8 @@ Instead of wasting that time, I started investing in myself by reading engineeri
 I decided to look for a fully remote job and remembered meeting someone from [Auth0](https://auth0.com/) at JS Conf Argentina. I already knew the product and its reputation, so I applied through their website. The interview process was interesting. Instead of a traditional technical test, I had to build a small project while pretending I was already part of the team. They evaluated not only my code but also how I communicated, asked questions, and handled uncertainty. I got the job and became Auth0's second employee in Colombia.
 
 Auth0 completely changed my professional landscape. I was suddenly working with talented people from around the world, and that pushed me to raise my standards as an engineer. I also went back to full-stack JavaScript, using Node.js in production, and found new areas of interest like [identity management](https://en.wikipedia.org/wiki/Identity_management) and [OAuth 2.0](https://en.wikipedia.org/wiki/OAuth#OAuth_2.0). Working remotely also sped up my English, since around 90% of my daily communication was in English.
+
+At Auth0 I also got to write. Our team started working on two products, and we noticed we were repeating a lot of components. I've always loved [Storybook](https://storybook.js.org/), so we used it to solve that problem. Dan Arias gave me the chance to write about it and interviewed me, and that became the article [Our Engineering Experience with React and Storybook](https://auth0.com/blog/our-engineering-experience-with-react-and-storybook/). I also worked with the content team on the first version of the Quick Start for using the Auth0 SDK with React Hooks. Tutorials have always caught my attention, so that felt natural.
 
 Beyond the technical side, Auth0 introduced me to company offsites, which I've come to appreciate at every company since. They showed me how important it is to build real relationships with colleagues, even when everyone is remote. I also got to travel to Seattle and Buenos Aires, and I learned to collaborate across time zones with teammates in Europe.
 

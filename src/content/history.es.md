@@ -168,12 +168,12 @@ Para 2019 ya llevaba un tiempo dando charlas, había hecho algo de mentoría y c
 
 El momento fue curioso, porque ese mismo año me mudé a Suecia. Rápidamente hice el traslado a la comunidad sueca y me convertí en el segundo experto en Web Technologies del país.
 
-El programa me dio la oportunidad de dar charlas en varios DevFest, en Estocolmo, Zagreb, Singapur, Ourense y Palermo. Me llevó a lugares que nunca habría visitado de otra forma, y a conferencias donde conocí a otros expertos. También fui a eventos en San Francisco, donde conocí a grandes referentes de la comunidad. Además me abrió la puerta a podcasts y entrevistas.
+El programa me dio la oportunidad de dar charlas en varios DevFest, en Estocolmo, Zagreb, Singapur, Ourense y Palermo. Me llevó a lugares que nunca habría visitado de otra forma, y a conferencias donde conocí a otros expertos. También fui a eventos para Google Developer Experts en San Francisco, donde conocí a grandes referentes de la comunidad. Además me abrió la puerta a podcasts y entrevistas.
 
-Otro reconocimiento fue ser Ambassador de **Auth0** desde 2022 hasta que el programa terminó en 2024. La gestión de identidad siempre me ha interesado, y ese rol la alimentó. Una de las charlas que me hicieron recorrer Europa y Asia como experto fue sobre [passkeys](https://en.wikipedia.org/wiki/Passkey_(credential)), un tema que me apasiona y una charla que recomiendo ver.
+Otro reconocimiento fue ser Ambassador de **Auth0** desde 2022 hasta que el programa terminó en 2024. La gestión de identidad siempre me ha interesado, y ese rol la alimentó. Una de las charlas que me hicieron recorrer Europa y Asia como experto fue sobre [passkeys](https://en.wikipedia.org/wiki/Passkey_(credential)), un tema que me apasiona.
 
 Compartir lo que sé también me dio algo de reconocimiento fuera de los programas. Hice un curso en inglés para YouTube sobre cómo construir componentes modernos con React y [Storybook](https://storybook.js.org/), y hablé mucho de Storybook en él. El equipo de Storybook me lo agradeció enviándome un paquete de swag.
 
-Convertirme en Twitch Partner fue otro hito. Durante el bootcamp mantuvimos una media constante de espectadores, y eso nos llevó hasta ahí. No es fácil en la categoría de desarrollo web, y menos en español. Ya no hago mucho streaming, pero fue un gran paso.
+Convertirme en Twitch Partner fue otro hito, y llegó después. Hice streaming de 2020 a 2025, y durante el bootcamp mantuvimos una media constante de espectadores, que fue lo que nos llevó hasta ahí. No es fácil en la categoría de desarrollo web, y menos en español. Ya no hago mucho streaming, pero fue un gran paso.
 
-En 2025 decidí dejar el programa de Google. Puede sonar raro para algunos, pero viajar tanto cansa, sobre todo por el tiempo absurdo que se pierde en los aeropuertos. Y es un verdadero sacrificio no compartir ese tiempo con tu familia.
+En 2025 decidí dejar el programa de Google para priorizar mi carrera.

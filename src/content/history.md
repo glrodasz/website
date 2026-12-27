@@ -154,7 +154,7 @@ Teaching has always been part of me, from my first talks to the courses I record
 
 Then something personal came up. I was about to have around six months of paternity leave. I'd be busy, but I wouldn't have to worry about work. It felt like the right moment to build a bootcamp, which I knew from experience takes time, and to give something back to the community. The developer community has taught me a lot and has given many people opportunities, me included. This was a way to return some of that.
 
-So I planned a bootcamp from scratch that would teach full-stack JavaScript end to end, and I called it [Undefined Academy](https://undefined.academy/). I already had experience streaming on Twitch, so I used it to let anyone join live. Every session was also uploaded to [YouTube](https://en.wikipedia.org/wiki/YouTube) to watch later.
+So I planned a bootcamp from scratch that would teach full-stack JavaScript end to end, and I called it [Undefined Academy](https://undefined.academy/). I already had experience streaming on Twitch, so I used it to let anyone join live. Every session was also uploaded to [YouTube](http://germo.me/bootcamp-en-diferido) to watch later.
 
 I would have been happy with 50 sign-ups, which was already more motivation than the dozen students I had in my first bootcamps. Then, before it started, I checked the list and found more than 6,000 people interested. That's when I realized this was serious. A program that big would be hard to manage across channels like [Discord](https://en.wikipedia.org/wiki/Discord), so I prepared carefully and wrote guides. My Twitch community and its moderators helped a lot, assisting students and setting up the whole event.
 

@@ -161,3 +161,17 @@ Me habría hecho feliz que se inscribieran unas 50 personas, que ya era más mot
 La primera clase tuvo cerca de 1.000 personas conectadas durante toda la sesión, una cifra inimaginable para esa época, incluso en esa categoría. El programa duró meses. Yo estaba en licencia, pero la vida siguió y tuvimos un par de descansos. Aun así, completamos 13 de las 16 semanas que habíamos planeado. Fue más que un bootcamp, con invitados en distintos temas y algunos eventos especiales. Me enorgullece que entregáramos un bootcamp de alta calidad en español.
 
 La mentoría también ha sido parte de mi carrera cada vez que he tenido tiempo, incluso dentro de las empresas. **Klarna** hacía una conferencia interna llamada [KonferenSE](https://germo.me/konferense2020) que promovía mentores, y yo fui mentor de dos de sus speakers. Di una clase en [Hyper Island](https://hyperisland.com/en/) y participé dos veces como mentor en **Women Developer Academy Europe**. No todo fue en español, como muestran esos tres casos. Lo más reciente fue en [Stockholm AI](https://www.stockholm.ai/), una mentoría más personalizada que me motivó igual.
+
+## Reconocimiento global y conferencias
+
+Para 2019 ya llevaba un tiempo dando charlas, había hecho algo de mentoría y compartía lo que sabía con posts en mi blog. Eso llamó la atención de dos [Google Developer Experts](https://developers.google.com/community/experts), que me recomendaron para el programa. Hice el proceso y, casi por casualidad, cumplí con todos los requisitos. Así que me embarqué en la aventura.
+
+El momento fue curioso, porque ese mismo año me mudé a Suecia. Rápidamente hice el traslado a la comunidad sueca y me convertí en el segundo experto en Web Technologies del país.
+
+El programa me dio la oportunidad de dar charlas en varios DevFest, en Estocolmo, Zagreb, Singapur, Ourense y Palermo. Me llevó a lugares que nunca habría visitado de otra forma, y a conferencias donde conocí a otros expertos. También fui a eventos en San Francisco, donde conocí a grandes referentes de la comunidad. Además me abrió la puerta a podcasts y entrevistas.
+
+Otro reconocimiento fue ser Ambassador de **Auth0** desde 2022 hasta que el programa terminó en 2024. La gestión de identidad siempre me ha interesado, y ese rol la alimentó. Una de las charlas que me hicieron recorrer Europa y Asia como experto fue sobre [passkeys](https://en.wikipedia.org/wiki/Passkey_(credential)), un tema que me apasiona y una charla que recomiendo ver.
+
+Convertirme en Twitch Partner fue otro hito. Durante el bootcamp mantuvimos una media constante de espectadores, y eso nos llevó hasta ahí. No es fácil en la categoría de desarrollo web, y menos en español. Ya no hago mucho streaming, pero fue un gran paso.
+
+En 2025 decidí dejar el programa de Google. Puede sonar raro para algunos, pero viajar tanto cansa, sobre todo por el tiempo absurdo que se pierde en los aeropuertos. Y es un verdadero sacrificio no compartir ese tiempo con tu familia.

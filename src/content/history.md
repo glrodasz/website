@@ -188,4 +188,14 @@ Becoming a Twitch Partner was another milestone, and it came thanks to the bootc
 
 In 2025 I decided to leave the Google program to prioritize my career.
 
-Today my focus is my work as a Senior Forward Deployed Engineer and finishing my personal projects, so for now I don't plan to join any other recognition program. That said, I'm always thinking about how to give back and share with the community, and at some point I'll bring something new.
+For now I don't plan to join any other recognition program, although I'm always thinking about how to give back and share with the community, and at some point I'll bring something new.
+
+## From Full-stack to AI Engineering
+
+While all of that was happening, my career kept moving. In 2021 I joined [EQT](https://eqtgroup.com/), one of the largest investment firms in the world, on the [Motherbrain](https://eqtgroup.com/about/motherbrain) team, which integrates AI and data into the private equity industry. I came from full-stack development, not machine learning.
+
+The best part of that team was the people. I was surrounded by machine learning engineers and very talented colleagues who welcomed me with open arms. Thanks to the projects we worked on, I could learn, put it into practice, and learn from the best. That's how I went, little by little, from full-stack to AI engineer.
+
+Today I work as a Senior Forward Deployed Engineer, helping internal teams bring AI into their own systems and problems. Because of confidentiality I can't say much about what we build, but that's where my focus is now. Outside of work, I'm still focused on finishing my personal projects.
+
+If you want to know more, I'm available to tell you about it in an interview.

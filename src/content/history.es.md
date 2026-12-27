@@ -188,4 +188,14 @@ Convertirme en Twitch Partner fue otro hito, y llegó gracias al bootcamp. Hice 
 
 En 2025 decidí dejar el programa de Google para priorizar mi carrera.
 
-Hoy mi foco está en mi trabajo como Senior Forward Deployed Engineer y en terminar mis proyectos personales, así que por ahora no tengo previsto entrar a ningún otro programa de reconocimiento. Eso sí, siempre estoy pensando en cómo devolver y compartir con la comunidad, y en algún momento voy a traer algo nuevo.
+Por ahora no tengo previsto entrar a ningún otro programa de reconocimiento, aunque siempre estoy pensando en cómo devolver y compartir con la comunidad, y en algún momento voy a traer algo nuevo.
+
+## De full-stack a ingeniero de IA
+
+Mientras todo eso pasaba, mi carrera siguió su propio camino. En 2021 entré a [EQT](https://eqtgroup.com/), una de las mayores firmas de inversión del mundo, al equipo de [Motherbrain](https://eqtgroup.com/about/motherbrain), que integra la IA y los datos en la industria del private equity. Yo venía del desarrollo full-stack, no del machine learning.
+
+Lo mejor de ese equipo fue la gente. Estaba rodeado de ingenieros de machine learning y de personas muy talentosas que me recibieron con los brazos abiertos. Gracias a los proyectos que hacíamos pude aprender, poner en práctica lo aprendido y aprender de los mejores. Así fue como pasé, poco a poco, de full-stack a ingeniero de IA.
+
+Hoy trabajo como Senior Forward Deployed Engineer, ayudando a potenciar equipos internos con implementaciones de IA en sus propios sistemas y problemas. Por temas de confidencialidad no puedo contar mucho de lo que hacemos, pero ahí está mi foco ahora. Fuera del trabajo sigo enfocado en terminar mis proyectos personales.
+
+Si quieres saber más, estoy disponible para contártelo en una entrevista.

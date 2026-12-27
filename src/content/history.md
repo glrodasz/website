@@ -198,4 +198,4 @@ The best part of that team was the people. I was surrounded by machine learning 
 
 Today I work as a Senior Forward Deployed Engineer, helping internal teams bring AI into their own systems and problems. Because of confidentiality I can't say much about what we build, but that's where my focus is now. Outside of work, I'm still focused on finishing my personal projects.
 
-If you want to know more, I'm available to tell you about it in an interview.
+If you want to know more, I'm happy to tell you about it in an interview.

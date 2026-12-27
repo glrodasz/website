@@ -198,4 +198,4 @@ Lo mejor de ese equipo fue la gente. Estaba rodeado de ingenieros de machine lea
 
 Hoy trabajo como Senior Forward Deployed Engineer, ayudando a potenciar equipos internos con implementaciones de IA en sus propios sistemas y problemas. Por temas de confidencialidad no puedo contar mucho de lo que hacemos, pero ahí está mi foco ahora. Fuera del trabajo sigo enfocado en terminar mis proyectos personales.
 
-Si quieres saber más, estoy disponible para contártelo en una entrevista.
+Si quieres saber más, con gusto te cuento en una entrevista.

@@ -172,6 +172,8 @@ The program gave me the chance to speak at several DevFests, in Stockholm, Zagre
 
 Another recognition was being an **Auth0** Ambassador from 2022 until the program ended in 2024. Identity management has always interested me, and that role fed it. One of the talks that took me around Europe and Asia as an expert was about [passkeys](https://en.wikipedia.org/wiki/Passkey_(credential)), a topic I'm passionate about and a talk I recommend watching.
 
+Sharing what I know also earned me some recognition outside the programs. I made a course in English for YouTube on building modern components with React and [Storybook](https://storybook.js.org/), and I talked a lot about Storybook in it. The Storybook team thanked me for it by sending me a package of swag.
+
 Becoming a Twitch Partner was another milestone. During the bootcamp we kept a steady average of viewers, and that got us there. It isn't easy in the web development category, especially in Spanish. I don't stream much anymore, but it was a big step.
 
 In 2025 I decided to leave the Google program. It might sound strange to some, but traveling that much is exhausting, especially because of the absurd amount of time you lose at airports. And it's a real sacrifice not to spend that time with your family.

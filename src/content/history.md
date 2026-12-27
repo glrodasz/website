@@ -18,7 +18,7 @@ I enrolled in Systems Engineering mostly because my friends were doing it. I tho
 
 University taught me many fundamentals, but it was in an extra summer course that I really got interested in web development. There I learned [PHP](https://en.wikipedia.org/wiki/PHP), [MySQL](https://en.wikipedia.org/wiki/MySQL), [jQuery](https://en.wikipedia.org/wiki/JQuery), and more CSS.
 
-I struggled with subjects like Calculus, Geometry, and Physics, and that pushed me to take more advanced courses. One of the most important was [Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern), which turned out to be crucial for my professional growth. I'm glad I took those courses early, because they gave me a stronger foundation as a software engineer.
+I struggled with subjects like Calculus, Geometry, and Physics, and that pushed me to take more advanced courses. One of the most important was [Design Patterns](https://en.wikipedia.org/wiki/Software_design_pattern), which turned out to be crucial for my professional growth. I'm glad I took those courses early, because they gave me a stronger foundation as a software engineer. I ended up starting to work before I graduated, but that foundation has stayed with me ever since.
 
 ## First Steps into the Tech Industry
 
@@ -70,7 +70,7 @@ Diversity has always been key to the success of a community for me. That's why I
 
 ## Building My Own Design Agency
 
-During this period, I also started a design agency with a designer I had met at **Komet Sales**, someone unusually open to suggestions from a development perspective.
+Communities weren't the only thing I built outside my day job. I also started a design agency with a designer I had met at **Komet Sales**, someone unusually open to suggestions from a development perspective.
 
 Back then the concept of a web designer was still emerging, and many designers were still working with a traditional print-design mindset. Things like [responsive design](https://en.wikipedia.org/wiki/Responsive_web_design), [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_%28front-end_framework%29), and [accessibility](https://en.wikipedia.org/wiki/Web_accessibility) were often ignored.
 
@@ -88,7 +88,7 @@ Running Space Monkeys, I learned how to work with clients, manage employees, and
 
 ## A Journey into Startups
 
-My first real startup experience was with **Docmeti**, a personalized skincare subscription built around each customer's skin type. It was one of my first chances to build not just software but a product tied to operations, laboratories, packaging, and distribution.
+My first real startup experience came from one of those projects, **Docmeti**, a personalized skincare subscription built around each customer's skin type. It was one of my first chances to build not just software but a product tied to operations, laboratories, packaging, and distribution.
 
 I worked on the platform, e-commerce flows, payments, orders, and integrations, and I also contributed to the product and the brand. From that project we developed **Mr. Och8**, a tattoo aftercare line that later helped us win **Capital Semilla** in Antioquia. It taught me how much range, adaptability, and resilience startup life asks for.
 
@@ -100,7 +100,7 @@ Docmeti taught me how complex physical products and operations are, and Workia s
 
 ## Embracing Remote Work
 
-While I was living in Medellín, I was working on a project for a bank. As often happens in large organizations, things moved slowly, with a lot of red tape, processes, and dependencies. Sometimes I finished all my coding in the first few hours of the day, but I was expected to spend the full day at the office, so I couldn't just leave.
+To understand how I got to Auth0, I need to go back a little. While I was living in Medellín, I was working on a project for a bank. As often happens in large organizations, things moved slowly, with a lot of red tape, processes, and dependencies. Sometimes I finished all my coding in the first few hours of the day, but I was expected to spend the full day at the office, so I couldn't just leave.
 
 Instead of wasting that time, I started investing in myself by reading engineering books, watching tutorials, and taking courses. One of those books was [*Remote*](https://basecamp.com/books/remote), written by the founders of [Basecamp](https://en.wikipedia.org/wiki/37signals). Until then I thought working remotely just meant working from home, but the book showed me a different philosophy, with more control over my time, more flexibility, and the freedom to focus on meaningful work. That resonated with me, especially because I enjoyed building side projects and exploring ideas beyond my job.
 
@@ -144,7 +144,7 @@ Teaching is the best way to learn for me. It always has been, since my first tal
 
 ## Creating CSS Conf Colombia
 
-When we decided to take on an international conference, our biggest advantage was the experience we had gained running the meetup community. Estefany had already given a talk at CSS Conf, so we spoke with its organizer and received permission to create the Colombian edition. From that moment, it took us a year of preparation. By then I had already planned my move to Sweden, so I had to organize most things from there.
+When we at Medellín CSS decided to take on an international conference, our biggest advantage was the experience we had gained running the meetup community. Estefany had already given a talk at CSS Conf, so we spoke with its organizer and received permission to create the Colombian edition. From that moment, it took us a year of preparation. By then I had already planned my move to Sweden, so I had to organize most things from there.
 
 I can't thank Henry Zarza enough. He was another of the organizers and, in practice, my Avatar in Medellín. Even though I had many contacts from past ventures, I had nobody on the ground to take care of all those errands, and Henry was always attentive and ready to help.
 
@@ -158,7 +158,7 @@ Although it was a wonderful challenge, I would think twice before doing it again
 
 ## Mentoring and Bootcamps
 
-In 2017 I was a mentor at the **World Tech Makers** full-stack bootcamp. I left with the feeling that we'd run out of time to cover many topics in depth. A bootcamp is meant to be fast training, so that comes with the format. But I already had enough experience to go much deeper, and there just wasn't time.
+To get to the bootcamp I mentioned in the Twitch story, I have to go back to 2017, when I was a mentor at the **World Tech Makers** full-stack bootcamp. I left with the feeling that we'd run out of time to cover many topics in depth. A bootcamp is meant to be fast training, so that comes with the format. But I already had enough experience to go much deeper, and there just wasn't time.
 
 Teaching has always been part of me, from my first talks to the courses I recorded on **Platzi**. I was also a mentor in Platzi Master, which I still consider one of the most complete bootcamps I know.
 
@@ -184,6 +184,8 @@ Another recognition was being an **Auth0** Ambassador from 2022 until the progra
 
 Sharing what I know also earned me some recognition outside the programs. I made a course in English for YouTube on building modern components with React and [Storybook](https://storybook.js.org/), and I talked a lot about Storybook in it. The Storybook team thanked me for it by sending me a package of swag.
 
-Becoming a Twitch Partner was another milestone, and it came later. I streamed from 2020 to 2025, and during the bootcamp we kept a steady average of viewers, which got us there. It isn't easy in the web development category, especially in Spanish. I don't stream much anymore, but it was a big step.
+Becoming a Twitch Partner was another milestone, and it came thanks to the bootcamp. I streamed from 2020 to 2025, and in those classes we kept a steady average of viewers, which got us there. It isn't easy in the web development category, especially in Spanish. I don't stream much anymore, but it was a big step.
 
 In 2025 I decided to leave the Google program to prioritize my career.
+
+Today my focus is my work as a Senior Forward Deployed Engineer and finishing my personal projects, so for now I don't plan to join any other recognition program. That said, I'm always thinking about how to give back and share with the community, and at some point I'll bring something new.

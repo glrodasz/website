@@ -18,7 +18,7 @@ Me matriculé en Ingeniería de Sistemas principalmente porque mis amigos lo est
 
 La universidad me enseñó muchos fundamentos, pero fue en un curso de verano extra donde de verdad me interesé por el desarrollo web. Ahí aprendí [PHP](https://en.wikipedia.org/wiki/PHP), [MySQL](https://en.wikipedia.org/wiki/MySQL), [jQuery](https://en.wikipedia.org/wiki/JQuery) y más CSS.
 
-Me costaron materias básicas como Cálculo, Geometría y Física, y eso también me empujó a tomar cursos más avanzados. Uno de los más importantes fue [Patrones de Diseño](https://en.wikipedia.org/wiki/Software_design_pattern), que resultó clave para mi crecimiento profesional. Me alegra haber tomado esos cursos temprano, porque me dieron una base más sólida como ingeniero de software.
+Me costaron materias básicas como Cálculo, Geometría y Física, y eso también me empujó a tomar cursos más avanzados. Uno de los más importantes fue [Patrones de Diseño](https://en.wikipedia.org/wiki/Software_design_pattern), que resultó clave para mi crecimiento profesional. Me alegra haber tomado esos cursos temprano, porque me dieron una base más sólida como ingeniero de software. Terminé empezando a trabajar antes de graduarme, pero esa base me ha acompañado desde entonces.
 
 ## Primeros pasos en la industria tecnológica
 
@@ -26,7 +26,7 @@ Cuando todavía estaba en la universidad recibí dos ofertas de trabajo y entrev
 
 La otra involucraba [Java](https://en.wikipedia.org/wiki/Java_%28programming_language%29) y muchos conceptos avanzados que todavía no conocía. La persona que me contrató estaba dispuesta a enseñarme, así que escogí esa. Me pareció una mejor oportunidad para aprender y crecer.
 
-Desafortunadamente, a los seis meses la empresa quebró. Gracias a una recomendación de mi antiguo jefe entré a otra empresa en un rol parecido. Ahí crecí muchísimo y me volví un ingeniero más completo.
+A los seis meses la empresa quebró, pero gracias a una recomendación de mi antiguo jefe entré a otra empresa en un rol parecido. Ahí crecí muchísimo y me volví un ingeniero más completo.
 
 ## De Java a JavaScript full-stack
 
@@ -34,7 +34,7 @@ A medida que aprendía, me di cuenta de que para construir aplicaciones web gran
 
 Por esa época descubrí [Node.js](https://en.wikipedia.org/wiki/Node.js), que permitía usar JavaScript en el servidor. Eso cambió mi forma de pensar el desarrollo full-stack. Usar un solo lenguaje en el frontend y en el backend me pareció un camino práctico para ser un mejor desarrollador full-stack.
 
-Igual que con PHP, JavaScript con frameworks como [Express.js](https://en.wikipedia.org/wiki/Express.js) hacía muy fácil montar un servidor rápidamente. Cuando salió ES6, o [ECMAScript 2015](https://en.wikipedia.org/wiki/ECMAScript_version_history#6th_Edition_%E2%80%93_ECMAScript_2015), me sumergí en sus novedades, que hicieron JavaScript todavía más poderoso y agradable.
+Igual que con PHP, JavaScript con frameworks como [Express.js](https://en.wikipedia.org/wiki/Express.js) hacía muy fácil montar un servidor rápidamente. Cuando salió ES6, o [ECMAScript 2015](https://en.wikipedia.org/wiki/ECMAScript_version_history#6th_Edition_%E2%80%93_ECMAScript_2015), me metí de lleno en sus novedades, que hicieron JavaScript todavía más poderoso y agradable.
 
 Frameworks como [Meteor](https://en.wikipedia.org/wiki/Meteor_%28web_framework%29) me empujaron aún más en esa dirección, al facilitar construir aplicaciones web y móviles con una base de código compartida. Se sentía eficiente, práctico y cercano al tipo de ingeniero que quería ser. Así que decidí especializarme en JavaScript.
 
@@ -70,7 +70,7 @@ La diversidad siempre ha sido clave para el éxito de una comunidad. Por eso cas
 
 ## Construyendo mi propia agencia de diseño
 
-En esa época también monté una agencia de diseño con un diseñador que había conocido en **Komet Sales**, alguien muy abierto a sugerencias desde el lado del desarrollo.
+Las comunidades no fueron lo único que hice por fuera del trabajo. También monté una agencia de diseño con un diseñador que había conocido en **Komet Sales**, alguien muy abierto a sugerencias desde el lado del desarrollo.
 
 En ese momento el concepto de diseñador web apenas estaba surgiendo, y muchos diseñadores todavía trabajaban con una mentalidad de diseño gráfico tradicional. Cosas como el [diseño responsivo](https://en.wikipedia.org/wiki/Responsive_web_design), [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_%28front-end_framework%29) y la [accesibilidad](https://en.wikipedia.org/wiki/Web_accessibility) casi siempre se ignoraban.
 
@@ -88,7 +88,7 @@ Dirigiendo Space Monkeys aprendí a trabajar con clientes, a gestionar empleados
 
 ## Un viaje por los startups
 
-Mi primera experiencia real en un startup fue con **Docmeti**, una suscripción de cuidado de la piel personalizada según el tipo de piel de cada cliente. Fue una de mis primeras oportunidades de construir no solo software sino un producto ligado a operaciones, laboratorios, empaques y distribución.
+Mi primera experiencia real en un startup vino de uno de esos proyectos, **Docmeti**, una suscripción de cuidado de la piel personalizada según el tipo de piel de cada cliente. Fue una de mis primeras oportunidades de construir no solo software sino un producto ligado a operaciones, laboratorios, empaques y distribución.
 
 Trabajé en la plataforma, los flujos de e-commerce, pagos, pedidos e integraciones, y también contribuí al producto y a la marca. De ese proyecto salió **Mr. Och8**, una línea de cuidado para tatuajes que después nos ayudó a ganar **Capital Semilla** en Antioquia. Me enseñó cuánto alcance, adaptabilidad y resiliencia exige la vida en un startup.
 
@@ -100,7 +100,7 @@ Docmeti me enseñó lo complejos que son los productos físicos y las operacione
 
 ## Adoptando el trabajo remoto
 
-Mientras vivía en Medellín, trabajaba en un proyecto para un banco. Como pasa a menudo en las organizaciones grandes, todo avanzaba lento, con mucha burocracia, procesos y dependencias. A veces terminaba todo mi trabajo de programación en las primeras horas del día, pero como se esperaba que estuviera la jornada completa en la oficina, no podía simplemente irme.
+Para entender cómo llegué a Auth0 toca devolverse un poco en el tiempo. Mientras vivía en Medellín, trabajaba en un proyecto para un banco. Como pasa a menudo en las organizaciones grandes, todo avanzaba lento, con mucha burocracia, procesos y dependencias. A veces terminaba todo mi trabajo de programación en las primeras horas del día, pero como se esperaba que estuviera la jornada completa en la oficina, no podía simplemente irme.
 
 En vez de desperdiciar ese tiempo, empecé a invertir en mí leyendo libros de ingeniería, viendo tutoriales y tomando cursos. Uno de esos libros fue [*Remote*](https://basecamp.com/books/remote), escrito por los fundadores de [Basecamp](https://en.wikipedia.org/wiki/37signals). Hasta entonces pensaba que trabajar de forma remota era simplemente trabajar desde casa, pero el libro me mostró una filosofía distinta, con más control sobre mi tiempo, más flexibilidad y la libertad de enfocarme en un trabajo con sentido. Eso resonó conmigo, sobre todo porque disfrutaba construir proyectos personales y explorar ideas más allá de mi trabajo.
 
@@ -144,7 +144,7 @@ Enseñar es la mejor forma de aprender para mí. Siempre lo ha sido, desde mis p
 
 ## Creando CSS Conf Colombia
 
-Cuando decidimos embarcarnos en una conferencia internacional, nuestra mayor ventaja era la experiencia que habíamos ganado con la comunidad del meetup. Estefany ya había dado una charla en CSS Conf, así que hablamos con su organizadora y nos dio permiso para crear la edición colombiana. Desde ese momento nos tomó un año de preparación. Para entonces yo ya tenía planeado mi viaje a Suecia, así que la mayor parte de las cosas me tocó organizarlas desde allá.
+Cuando en Medellín CSS decidimos embarcarnos en una conferencia internacional, nuestra mayor ventaja era la experiencia que habíamos ganado con la comunidad del meetup. Estefany ya había dado una charla en CSS Conf, así que hablamos con su organizadora y nos dio permiso para crear la edición colombiana. Desde ese momento nos tomó un año de preparación. Para entonces yo ya tenía planeado mi viaje a Suecia, así que la mayor parte de las cosas me tocó organizarlas desde allá.
 
 No tengo cómo agradecerle a Henry Zarza. Era otro de los organizadores y, en la práctica, mi Avatar en Medellín. Aunque yo tenía muchos contactos de emprendimientos anteriores, no tenía a nadie en el terreno que se encargara de todas esas diligencias, y Henry siempre estuvo atento y dispuesto a ayudarme.
 
@@ -158,7 +158,7 @@ Aunque fue un reto maravilloso, me lo pensaría dos veces si tuviera que hacerlo
 
 ## Mentoría y bootcamps
 
-En 2017 fui mentor del bootcamp full-stack de **World Tech Makers**. Salí con la sensación de que nos faltó tiempo para abarcar muchos más temas en profundidad. Un bootcamp busca justamente dar un entrenamiento rápido, así que eso viene con el formato. Pero yo ya tenía experiencia suficiente para profundizar mucho más, y simplemente no había tiempo.
+Para llegar al bootcamp que mencioné en Twitch, toca devolverse a 2017, cuando fui mentor del bootcamp full-stack de **World Tech Makers**. Salí con la sensación de que nos faltó tiempo para abarcar muchos más temas en profundidad. Un bootcamp busca justamente dar un entrenamiento rápido, así que eso viene con el formato. Pero yo ya tenía experiencia suficiente para profundizar mucho más, y simplemente no había tiempo.
 
 Enseñar siempre ha estado dentro de mí, desde mis primeras charlas hasta los cursos que grabé en **Platzi**. También fui mentor en Platzi Master, que sigo considerando uno de los bootcamps más completos que conozco.
 
@@ -184,6 +184,8 @@ Otro reconocimiento fue ser Ambassador de **Auth0** desde 2022 hasta que el prog
 
 Compartir lo que sé también me dio algo de reconocimiento fuera de los programas. Hice un curso en inglés para YouTube sobre cómo construir componentes modernos con React y [Storybook](https://storybook.js.org/), y hablé mucho de Storybook en él. El equipo de Storybook me lo agradeció enviándome un paquete de swag.
 
-Convertirme en Twitch Partner fue otro hito, y llegó después. Hice streaming de 2020 a 2025, y durante el bootcamp mantuvimos una media constante de espectadores, que fue lo que nos llevó hasta ahí. No es fácil en la categoría de desarrollo web, y menos en español. Ya no hago mucho streaming, pero fue un gran paso.
+Convertirme en Twitch Partner fue otro hito, y llegó gracias al bootcamp. Hice streaming de 2020 a 2025, y en esas clases mantuvimos una media constante de espectadores, que fue lo que nos llevó hasta ahí. No es fácil en la categoría de desarrollo web, y menos en español. Ya no hago mucho streaming, pero fue un gran paso.
 
 En 2025 decidí dejar el programa de Google para priorizar mi carrera.
+
+Hoy mi foco está en mi trabajo como Senior Forward Deployed Engineer y en terminar mis proyectos personales, así que por ahora no tengo previsto entrar a ningún otro programa de reconocimiento. Eso sí, siempre estoy pensando en cómo devolver y compartir con la comunidad, y en algún momento voy a traer algo nuevo.

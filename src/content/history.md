@@ -66,11 +66,11 @@ The success of that community eventually led us to organize Colombia's first CSS
 
 ## Building My Own Agency
 
-Communities weren't the only thing I built outside my day job. I also started a design agency with a great designer, Juan Garces.
+Communities weren't the only thing I built outside my day job. I also started a design agency with a great designer, Juan Garcés.
 
 Back then the concept of a web designer was still emerging, and many designers were still working with a traditional print-design mindset. Things like [responsive design](https://en.wikipedia.org/wiki/Responsive_web_design), [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_%28front-end_framework%29), and [accessibility](https://en.wikipedia.org/wiki/Web_accessibility) were often ignored.
 
-But with Juan Garces it was different. He understood how important those things were for the web, and we shared the same interest in combining design quality with technical feasibility.
+But with Juan Garcés it was different. He understood how important those things were for the web, and we shared the same interest in combining design quality with technical feasibility.
 
 Eventually he left the company where we met, but we stayed in touch and started collaborating on small freelance projects. After a few successful ones we saw a bigger opportunity. Many agencies weren't fully embracing new technologies and web trends, so we decided to create our own agency and do things differently. That's how **Space Monkeys** was born.
 

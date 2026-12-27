@@ -66,11 +66,11 @@ El éxito de esa comunidad eventualmente nos llevó a organizar la primera confe
 
 ## Construyendo mi propia agencia
 
-Las comunidades no fueron lo único que hice por fuera del trabajo. También monté una agencia de diseño con un gran diseñador: Juan Garces.
+Las comunidades no fueron lo único que hice por fuera del trabajo. También monté una agencia de diseño con un gran diseñador: Juan Garcés.
 
 En aquel entonces el concepto de diseñador web apenas estaba surgiendo, y muchos diseñadores todavía trabajaban con una mentalidad de diseño gráfico tradicional. Cosas como el [diseño responsivo](https://en.wikipedia.org/wiki/Responsive_web_design), [Bootstrap](https://en.wikipedia.org/wiki/Bootstrap_%28front-end_framework%29) y la [accesibilidad](https://en.wikipedia.org/wiki/Web_accessibility) casi siempre se ignoraban.
 
-Pero con Juan Garces era distinto. Entendía lo importantes que eran esas cosas para la web, y compartíamos el interés por combinar calidad de diseño con viabilidad técnica.
+Pero con Juan Garcés era distinto. Entendía lo importantes que eran esas cosas para la web, y compartíamos el interés por combinar calidad de diseño con viabilidad técnica.
 
 Con el tiempo, él dejó la empresa donde nos conocimos, pero seguimos en contacto y empezamos a colaborar en pequeños proyectos freelance. Después de algunos proyectos exitosos vimos una oportunidad más grande. Muchas agencias no estaban adoptando del todo las nuevas tecnologías y tendencias web, así que decidimos crear nuestra propia agencia para hacer las cosas diferente, así nació **Space Monkeys**.
 
